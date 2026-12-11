@@ -1,0 +1,20 @@
+# Chinese Navigation Links
+main:
+  - name: 简介
+    url: /
+    weight: 10
+  - name: 论文
+    url: /#papers
+    weight: 11
+  - name: 博客
+    url: /#blog
+    weight: 12
+  - name: 经历
+    url: experience/
+    weight: 20
+  - name: 发表论文
+    url: publications/
+    weight: 30
+  - name: 技术博客
+    url: blog/
+    weight: 40

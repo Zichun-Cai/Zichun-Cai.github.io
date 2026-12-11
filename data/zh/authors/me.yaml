@@ -1,0 +1,114 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: 蔡梓淳
+  given: 梓淳
+  family: 蔡
+  alternate: Zichun Cai
+role: 计算机科学博士生
+bio: |
+  香港城市大学 [SID Lab](https://chenyuanwu.com/group/) 计算机科学在读博士生，
+  导师为[吴晨源（Chenyuan Wu）](https://chenyuanwu.com/)教授。
+
+  研究方向涵盖 AI 基础设施（AI Infra）、分布式系统与 AI Agent。
+
+  目前常驻[深圳河套学院（SLAI）](https://www.slai.edu.cn/)，
+  联合导师为[丛林（Lin William Cong）](https://www.linwilliamcong.com/)教授。
+
+affiliations:
+  - name: 香港城市大学
+    url: https://www.cityu.edu.hk/
+  - name: SID Lab & 深圳河套学院 (SLAI)
+    url: https://chenyuanwu.com/group/
+
+links:
+  - icon: at-symbol
+    url: mailto:zichuncai2-c@my.cityu.edu.hk
+    label: 发送邮件
+  - icon: brands/github
+    url: https://github.com/Cai-Zichun-Jason
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/
+    label: Google Scholar
+
+interests:
+  - AI 基础设施 (AI Infra)
+  - 分布式系统
+  - AI Agent
+  - DeFi 与 MEV
+  - 区块链技术
+
+education:
+  - degree: 计算机科学博士（在读）
+    institution: 香港城市大学
+    start: 2025-09-01
+    end: 2029-06-30
+    summary: |
+      计算机科学博士生，研究方向为 AI Infra、分布式系统与 AI Agent。
+    button:
+      text: 下载简历 (CV)
+      url: /uploads/resume.pdf
+      icon: hero/arrow-down-tray
+  - degree: 信息技术理学硕士
+    institution: 香港科技大学
+    start: 2022-09-01
+    end: 2023-12-01
+  - degree: 信息工程工学学士
+    institution: 中山大学
+    start: 2018-09-01
+    end: 2022-06-30
+
+experience:
+  - role: 研究实习生 (Research Intern)
+    org: Lyquor Labs
+    org_url: https://lyquor.xyz/
+    start: 2026-08-01
+    end: ''
+    summary: |
+      参与研发链级 DNS（Chain-Level DNS）、去中心化发布-订阅协议（Decentralized Pub-Sub Protocol）等系统。
+  - role: 研究助理 (Research Assistant)
+    org: 香港理工大学互联网与移动计算实验室 (IMCL)
+    start: 2024-04-01
+    end: 2025-03-31
+    summary: |
+      基于 Hyperledger Fabric 研发面向区块链数据共享平台的解决方案。
+    button:
+      text: 返回主页
+      url: /
+      icon: hero/arrow-down-tray
+
+skills:
+  - name: 技术技能
+    items:
+      - label: Go
+        level: 5
+      - label: Python
+        level: 5
+      - label: Kubernetes
+        level: 4
+      - label: Docker
+        level: 4
+      - label: React.js
+        level: 4
+      - label: Rust
+        level: 3
+  - name: 科研与表达
+    items:
+      - label: 学术写作
+        level: 4
+      - label: 学术会议报告
+        level: 3
+      - label: 项目申请书撰写
+        level: 3
+
+languages:
+  - name: 中文（普通话 / 粤语）
+    level: 5
+    label: 母语
+  - name: 英语
+    level: 4
+    label: 流利
+
+awards: []

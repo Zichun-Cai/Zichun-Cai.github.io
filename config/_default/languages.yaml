@@ -2,21 +2,24 @@
 #   Create a section for each of your site's languages.
 #   Documentation: https://docs.hugoblox.com/reference/language/
 
-# Default language
+# Default language (served at /)
 en:
   locale: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  weight: 1
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  locale: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+# Simplified Chinese (served at /zh/)
+zh:
+  locale: zh-Hans
+  weight: 2
+  title: '蔡梓淳 Zichun Cai'
+  params:
+    hugoblox:
+      _merge: deep
+      identity:
+        name: '蔡梓淳 Zichun Cai'
+        tagline: '香港城市大学计算机科学博士生'
+        description: '蔡梓淳的个人主页 —— 香港城市大学计算机科学博士生，研究方向为 AI Infra、分布式系统与 AI Agent。'
+      locale:
+        date_format: '2006年1月2日'
+        time_format: '15:04'
+        address_format: zh-cn

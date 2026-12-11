@@ -1,0 +1,24 @@
+# Custom Simplified Chinese overrides for HugoBlox UI strings
+- id: home
+  translation: 首页
+
+- id: close
+  translation: 关闭
+
+- id: theme_selector
+  translation: 显示偏好
+
+- id: btn_copied
+  translation: 已复制
+
+- id: about_me
+  translation: 个人简介
+
+- id: interests
+  translation: 研究方向
+
+- id: experience
+  translation: 科研与工作经历
+
+- id: present
+  translation: 至今

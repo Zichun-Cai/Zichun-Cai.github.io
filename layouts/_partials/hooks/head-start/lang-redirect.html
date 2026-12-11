@@ -1,0 +1,63 @@
+{{- $zhURL := "" -}}
+{{- if eq .Lang "en" -}}
+  {{- $zhURL = "/zh/" -}}
+  {{- range .Translations -}}
+    {{- if eq .Lang "zh" -}}
+      {{- $zhURL = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<script>
+(function () {
+  try {
+    var KEY = 'site_lang_pref';
+    var params = new URLSearchParams(window.location.search);
+    var forced = params.get('lang');
+    if (forced === 'en' || forced === 'zh') {
+      localStorage.setItem(KEY, forced);
+    }
+
+    document.addEventListener('click', function (e) {
+      var link = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!link) return;
+      var list = link.closest('ul');
+      if (list && list.previousElementSibling && list.previousElementSibling.hasAttribute('data-hb-language-chooser')) {
+        var pathname = new URL(link.href, window.location.origin).pathname;
+        var isZh = /^\/zh(\/|$)/.test(pathname);
+        localStorage.setItem(KEY, isZh ? 'zh' : 'en');
+      }
+    }, true);
+    {{- if eq .Lang "en" }}
+
+    if (document.referrer) {
+      try {
+        var ref = new URL(document.referrer);
+        if (ref.origin === window.location.origin && /^\/zh(\/|$)/.test(ref.pathname)) {
+          localStorage.setItem(KEY, 'en');
+          return;
+        }
+      } catch (_) {}
+    }
+
+    if (/bot|crawler|spider|crawling|headless/i.test(navigator.userAgent || '')) {
+      return;
+    }
+
+    var pref = localStorage.getItem(KEY);
+    if (pref === 'en') {
+      return;
+    }
+
+    var primaryLang = (navigator.languages && navigator.languages.length ? navigator.languages[0] : navigator.language) || '';
+    var isChineseBrowser = /^zh\b/i.test(primaryLang);
+
+    if (pref === 'zh' || isChineseBrowser) {
+      var target = {{ $zhURL | jsonify | safeJS }};
+      if (target && window.location.pathname !== target) {
+        window.location.replace(target + window.location.search + window.location.hash);
+      }
+    }
+    {{- end }}
+  } catch (_) {}
+})();
+</script>
