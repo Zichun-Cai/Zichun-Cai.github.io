@@ -64,8 +64,3 @@ slides: ""
 本文对七种主流基于 DAG 的 BFT 共识协议——**Narwhal-Tusk**、**Bullshark**、**Mysticeti**、**MEVSUI**、**AlephBFT**、**Mahi-Mahi** 与 **Autobahn**——中的交易顺序操纵（MEV）进行了全面系统的实验基准研究，通过三种面向 DAG 的攻击策略（**fissure**、**speculative**、**sluggish**）评估了 **frontrunning**、**backrunning** 与 **sandwiching** 三类 MEV 攻击。
 
 论文发表于 *Proceedings of the ACM on Management of Data*（第 4 卷第 6 期，Article No. 383，第 1–27 页，2026 年 12 月；SIGMOD 2027）。DOI：[10.1145/3856378](https://doi.org/10.1145/3856378)。
-
----
-
-> [!NOTE]
-> 点击上方 _引用（Cite）_ 按钮即可导出 BibTeX 引用信息到您的文献管理软件中。

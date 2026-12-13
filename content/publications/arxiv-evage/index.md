@@ -83,8 +83,3 @@ slides: ""
 ---
 
 We present EVAge, a novel framework for autonomous MEV (Maximal Extractable Value) generation and adaptation using multi-agent systems. Our approach leverages collaborative multi-agent harnessing to dynamically adapt to changing blockchain conditions and maximize extraction efficiency. The framework demonstrates significant improvements over traditional single-agent MEV strategies.
-
----
-
-> [!NOTE]
-> Click the _Cite_ button to export publication metadata into your reference management software.

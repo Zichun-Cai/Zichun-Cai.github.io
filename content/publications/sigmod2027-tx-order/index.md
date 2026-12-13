@@ -87,8 +87,3 @@ slides: ""
 This paper experimentally benchmarks transaction-order manipulation (MEV) across seven major DAG-based BFT consensus protocols—**Narwhal-Tusk**, **Bullshark**, **Mysticeti**, **MEVSUI**, **AlephBFT**, **Mahi-Mahi**, and **Autobahn**—evaluating three MEV families (**frontrunning**, **backrunning**, and **sandwiching**) via three DAG-specific attack strategies (**fissure**, **speculative**, and **sluggish**).
 
 Published in *Proceedings of the ACM on Management of Data* (Vol. 4, Issue 6, Article No. 383, pp. 1–27, December 2026; SIGMOD 2027). DOI: [10.1145/3856378](https://doi.org/10.1145/3856378).
-
----
-
-> [!NOTE]
-> Click the _Cite_ button to export publication metadata into your reference management software.
