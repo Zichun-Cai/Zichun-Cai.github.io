@@ -1,0 +1,18 @@
+@article{10.1145/3856378,
+  author = {Mirzaei, Iliya and Cai, Zichun and Wu, Chenyuan and Amiri, Mohammad Javad},
+  title = {Transaction Order Under Attack: Benchmarking MEV in DAG-based BFT Consensus Protocols},
+  year = {2026},
+  issue_date = {December 2026},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  volume = {4},
+  number = {6},
+  url = {https://doi.org/10.1145/3856378},
+  doi = {10.1145/3856378},
+  abstract = {Distributed data management systems utilize State Machine Replication (SMR) for fault tolerance, enabling fault-tolerant protocols to maintain safety and liveness despite failures. However, SMR does not prevent maximal extractable value (MEV) attacks where an adversarial proposer manipulates the order of transactions for its own profit. These attacks are particularly pronounced in recently industry-adopted DAG-based consensus protocols, which allow multiple nodes to propose concurrently. Despite their increased exposure to MEV attacks, there is no systematic study of such vulnerabilities. This paper closes this gap by experimentally studying transaction-order manipulation in seven major DAG-based protocols: Narwhal-Tusk, Bullshark, Mysticeti, MEVSUI, AlephBFT, Mahi-Mahi, and Autobahn. We investigate three MEV families: frontrunning, backrunning, and sandwiching, and instantiate them through three DAG-specific attack strategies: fissure, speculative, and sluggish. Our evaluations span various scalability, geo-distribution, offensive, and defensive parameters, together with protocol-specific tuning studies. Results reveal various insights: some protocols exhibit consistent weaknesses, whereas others exhibit selective attack surfaces. Our findings indicate that MEV exposure is not simply a byproduct of using DAGs but depends on each protocol's architectural design choices in block construction, dependency propagation, leader selection, and total ordering.},
+  journal = {Proc. ACM Manag. Data},
+  month = dec,
+  articleno = {383},
+  numpages = {27},
+  keywords = {dag-based bft, consensus, maximal extractable value (mev), transaction ordering, frontrunning, backrunning, sandwich attacks, benchmarking}
+}

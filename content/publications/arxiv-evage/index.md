@@ -26,6 +26,9 @@ publishDate: '2026-09-01T00:00:00Z'
 publication_types: ['preprint']
 
 # Publication metadata
+publication:
+  name: "arXiv preprint arXiv:2609.27424"
+  short_name: "arXiv:2609.27424"
 
 peer_reviewed: false
 

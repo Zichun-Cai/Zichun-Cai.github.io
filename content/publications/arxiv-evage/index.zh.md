@@ -22,6 +22,10 @@ publishDate: '2026-09-01T00:00:00Z'
 
 publication_types: ['preprint']
 
+publication:
+  name: "arXiv preprint arXiv:2609.27424"
+  short_name: "arXiv:2609.27424"
+
 peer_reviewed: false
 
 abstract: 本文提出 EVAge，一种基于多智能体协作框架的自主 MEV（最大可提取价值）策略生成与自适应系统。该方法利用多智能体协同机制动态适应不断变化的区块链环境，提升跨协议与跨链策略复用率和提取效率，显著优于传统单智能体 MEV 策略。
